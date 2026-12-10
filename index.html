@@ -6,10 +6,10 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
     <title>Truck Planner</title>
 </head>
-<body>
+<body class="bg-info" >
     <main class="container py-5">
-        <h1 class="display-6 fw-bold">Intrusive Flavors</h1>
-        <p class="lead text-secondary mb-4">Where should we park this week?</p>
+        <h1 class="display-6 fw-bold text-center">Intrusive Flavors</h1>
+        <p class="lead text-secondary mb-4 text-center">Where should we park this week?</p>
 
         <div class="card shadow-sm mb-4">
             <div class="card-body">
@@ -18,7 +18,7 @@
                         <label for="city" class="form-label">City</label>
                             <select id="city" class="form-select">
                             <option value="latitude=35.22709&longitude=-80.84313">Charlotte</option>
-          `                  <option value="latitude= 35.7721&longitude=-78.63861">Raleigh</option>
+                            <option value="latitude= 35.7721&longitude=-78.63861">Raleigh</option>
                             <option value="latitude=35.78264&longitude=-80.8873">Statesville</option>
                             </select>
                             
@@ -37,7 +37,7 @@
             </div>
         </div>
 
-        <p id="status" class="fw-bold"></p>
+        <p id="status" class="fw-bolder text-center"></p>
         <ul id="results" class="list-group shadow-sm"></ul>
     </main>
     <script src="script.js"></script>
